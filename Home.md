@@ -1,0 +1,2 @@
+Welcome to the **PRIVATE-method wiki**!
+PRIVATE method masks network traffic features to prevent traffic-based attacks on IoT! The method was made with [Python](https://www.python.org/download/releases/3.0/), machine learning algorithms and [scikit-learn](https://scikit-learn.org/stable/)!
